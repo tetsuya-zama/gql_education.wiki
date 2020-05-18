@@ -1,1 +1,2 @@
-Welcome to the gql_education wiki!
+[GraphQL概論](./GraphQL概論)
+[サンプルアプリのスキーマ解説](./サンプルアプリのスキーマ解説)
